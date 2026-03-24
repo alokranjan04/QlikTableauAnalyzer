@@ -1,0 +1,5 @@
+{
+  "name": "QlikView to Tableau Analyzer",
+  "description": "An AI-powered tool to reverse engineer QlikView applications and generate structured JSON documentation for Tableau migration.",
+  "requestFramePermissions": []
+}
